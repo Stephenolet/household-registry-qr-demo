@@ -1,0 +1,9 @@
+registry_column,attribute_uid
+household_id,ATTR_HOUSEHOLD_ID
+site,ATTR_SITE
+zone,ATTR_ZONE
+household_size,ATTR_HH_SIZE
+head_sex,ATTR_HEAD_SEX
+vulnerability_category,ATTR_VULN_CATEGORY
+cash_approved,ATTR_CASH_APPROVED
+shelter_approved,ATTR_SHELTER_APPROVED

@@ -1,0 +1,7 @@
+key,value
+program,PROGRAM_UID
+tracked_entity_type,TE_TYPE_UID
+org_unit:Site A,ORGUNIT_SITE_A
+org_unit:Site B,ORGUNIT_SITE_B
+org_unit:Site C,ORGUNIT_SITE_C
+default_date,2026-02-10
