@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Household Registry and QR Card Workflow, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Python workflow that turns a vulnerability assessment workbook into a checked household registry, prints QR cards for verified and approved households (the QR holds the household ID only) and builds DHIS2 Tracker payloads, sending them only after a dry run and with valid UIDs. All households are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "DHIS2",
+    "household registry",
+    "QR codes",
+    "Python",
+    "synthetic data"
+  ]
+}
